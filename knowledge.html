@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Knowledge Bank - Compliance guides, FAQs, articles, and checklists for Indian businesses. Learn about company law, taxation, and regulatory compliance.">
+    <title>Knowledge Bank - Compliance Guides, FAQs & Articles</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .article-card {
+            background: var(--color-white);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-base);
+            border: 1px solid var(--color-border);
+        }
+
+        .article-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-4px);
+        }
+
+        .article-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background: var(--color-light-blue);
+            color: var(--color-primary-blue);
+            border-radius: var(--radius-sm);
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .search-box {
+            max-width: 600px;
+            margin: 0 auto var(--spacing-xl);
+        }
+    </style>
+    <link rel="icon" type="image/png" href="photo/favicon.png">
+</head>
+
+<body>
+    <!-- ===== HEADER & NAVIGATION ===== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo"><img src="photo/ca-logo.png" alt="CS Firm Logo"></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="javascript:void(0)" class="nav-link dropdown-toggle">
+                        About Us <span class="dropdown-arrow">&#9660;</span>
+                    </a>
+                                        <div class="dropdown-menu">
+                        <a href="yash-shah-profile.html" class="dropdown-item">Mr. Yash K. Shah Profile</a>
+                        <a href="our-associates.html" class="dropdown-item">Our Associates</a>
+                        <a href="areas-of-specialization.html" class="dropdown-item">Areas of Specialization</a>
+                        <a href="certifications-registrations.html" class="dropdown-item">Certifications & Registrations</a>
+                    </div>
+                </li>
+
+                <!-- Mega Menu: Start Your Business -->
+                <li class="nav-item-compact-dropdown">
+                    <a href="javascript:void(0)" class="nav-link compact-toggle">
+                        Start Your Business <span class="dropdown-arrow">&#9660;</span>
+                    </a>
+                    <div class="mega-menu-compact">
+                        <div class="compact-container">
+                            <ul class="compact-left">
+                                <li class="compact-cat-item active" data-target="company-reg">
+                                    <span class="compact-cat-link">Company Registration <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="govt-reg">
+                                    <span class="compact-cat-link">Government Registrations <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="tax-reg">
+                                    <span class="compact-cat-link">Tax Registrations <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="org-reg">
+                                    <span class="compact-cat-link">Organizational Registrations <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="digital-cert">
+                                    <span class="compact-cat-link">Digital & Compliance Certifications <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                            </ul>
+                            <div class="compact-right">
+                                <div id="company-reg" class="compact-sub-group active">
+                                    <a href="services/private-limited-company-registration.html"
+                                        class="compact-sub-link">Private Limited Company Registration</a>
+                                    <a href="services/llp-registration.html" class="compact-sub-link">LLP
+                                        Registration</a>
+                                    <a href="services/partnership-firm-registration.html"
+                                        class="compact-sub-link">Partnership Firm Registration</a>
+                                    <a href="services/opc-registration.html" class="compact-sub-link">OPC
+                                        Registration</a>
+                                    <a href="services/public-limited-company-registration.html"
+                                        class="compact-sub-link">Public Limited Company Registration</a>
+                                    <a href="services/ngo-society-trust-registration.html"
+                                        class="compact-sub-link">Society Registration</a>
+                                    <a href="services/ngo-society-trust-registration.html"
+                                        class="compact-sub-link">Trust Registration</a>
+                                    <a href="services/nidhi-company-registration.html" class="compact-sub-link">Nidhi
+                                        Company Registration</a>
+                                    <a href="services/producer-company-registration.html"
+                                        class="compact-sub-link">Producer Company Registration</a>
+                                    <a href="services/startup-advisory.html" class="compact-sub-link">Startup India
+                                        Registration</a>
+                                    <a href="services/ngo-society-trust-registration.html" class="compact-sub-link">NGO
+                                        Registration</a>
+                                </div>
+                                <div id="govt-reg" class="compact-sub-group">
+                                    <a href="services/iec-import-export-code.html" class="compact-sub-link">IEC (Import
+                                        Export Code) Registration</a>
+                                    <a href="services/msme-udyam-registration.html" class="compact-sub-link">MSME /
+                                        Udyam Registration</a>
+                                    <a href="services/shop-establishment-license.html" class="compact-sub-link">Shop &
+                                        Establishment Registration</a>
+                                    <a href="services/pf-esic-compliance.html" class="compact-sub-link">EPFO
+                                        Registration</a>
+                                    <a href="services/pf-esic-compliance.html" class="compact-sub-link">ESIC
+                                        Registration</a>
+                                    <a href="services/professional-tax-compliance.html"
+                                        class="compact-sub-link">Professional Tax Registration</a>
+                                </div>
+                                <div id="tax-reg" class="compact-sub-group">
+                                    <a href="services/gst-registration.html" class="compact-sub-link">GST
+                                        Registration</a>
+                                    <a href="services/tan-application.html" class="compact-sub-link">TAN Application</a>
+                                    <a href="services/pan-application.html" class="compact-sub-link">PAN Application</a>
+                                </div>
+                                <div id="org-reg" class="compact-sub-group">
+                                    <a href="services/virtual-office-registration.html" class="compact-sub-link">Virtual
+                                        Office Registration</a>
+                                    <a href="services/fssai-registration.html" class="compact-sub-link">FSSAI Basic
+                                        License</a>
+                                    <a href="services/fssai-registration.html" class="compact-sub-link">FSSAI State
+                                        License</a>
+                                    <a href="services/fssai-registration.html" class="compact-sub-link">FSSAI Central
+                                        License</a>
+                                </div>
+                                <div id="digital-cert" class="compact-sub-group">
+                                    <a href="services/dsc-digital-signature-certificate.html"
+                                        class="compact-sub-link">Digital Signature Certificate (DSC)</a>
+                                    <a href="services/dsc-digital-signature-certificate.html"
+                                        class="compact-sub-link">Class 3 DSC</a>
+                                    <a href="services/trademark-registration.html" class="compact-sub-link">Trademark
+                                        Registration (Basic)</a>
+                                    <a href="services/iso-certification.html" class="compact-sub-link">ISO
+                                        Certification</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Mega Menu: Manage Your Business -->
+                <li class="nav-item-compact-dropdown">
+                    <a href="javascript:void(0)" class="nav-link compact-toggle">
+                        Manage Your Business <span class="dropdown-arrow">&#9660;</span>
+                    </a>
+                    <div class="mega-menu-compact">
+                        <div class="compact-container">
+                            <ul class="compact-left">
+                                <li class="compact-cat-item active" data-target="corp-comp">
+                                    <span class="compact-cat-link">Corporate Compliance <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="acct-payroll">
+                                    <span class="compact-cat-link">Accounting & Payroll <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="tax-filing">
+                                    <span class="compact-cat-link">Taxation & Filings <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="audit-fin">
+                                    <span class="compact-cat-link">Audit & Financial Reporting <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="ipr-rights">
+                                    <span class="compact-cat-link">Intellectual Property Rights (IPR) <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="cert-license">
+                                    <span class="compact-cat-link">Certifications & Licenses <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                            </ul>
+                            <div class="compact-right">
+                                <div id="corp-comp" class="compact-sub-group active">
+                                    <a href="services/annual-roc-filing.html" class="compact-sub-link">Annual ROC
+                                        Filings</a>
+                                    <a href="services/agm-documentation.html" class="compact-sub-link">AGM
+                                        Documentation</a>
+                                    <a href="services/directors-kyc-dir-3.html" class="compact-sub-link">Directors KYC
+                                        (DIR-3)</a>
+                                    <a href="services/company-name-change.html" class="compact-sub-link">Company Name
+                                        Change</a>
+                                    <a href="services/address-change.html" class="compact-sub-link">Address Change</a>
+                                    <a href="services/share-transfer-transmission.html" class="compact-sub-link">Share
+                                        Transfer</a>
+                                    <a href="services/share-allotment.html" class="compact-sub-link">Share Allotment</a>
+                                    <a href="services/moa-aoa-amendments.html" class="compact-sub-link">MoA & AoA
+                                        Amendments</a>
+                                    <a href="services/strike-off-company-closure.html" class="compact-sub-link">Closure
+                                        of Company / Strike-off</a>
+                                </div>
+                                <div id="acct-payroll" class="compact-sub-group">
+                                    <a href="services/accounting-bookkeeping.html" class="compact-sub-link">Bookkeeping
+                                        Services</a>
+                                    <a href="services/payroll-processing.html" class="compact-sub-link">Payroll
+                                        Processing</a>
+                                    <a href="services/hr-compliance.html" class="compact-sub-link">HR Compliance</a>
+                                    <a href="services/pf-esic-compliance.html" class="compact-sub-link">PF/ESI
+                                        Management</a>
+                                </div>
+                                <div id="tax-filing" class="compact-sub-group">
+                                    <a href="services/gst-return-filing.html" class="compact-sub-link">GST Return
+                                        Filing</a>
+                                    <a href="services/gst-audit.html" class="compact-sub-link">GST Audit</a>
+                                    <a href="services/tds-return-filing.html" class="compact-sub-link">TDS Return
+                                        Filing</a>
+                                    <a href="services/income-tax-return-filing-itr.html" class="compact-sub-link">Income
+                                        Tax Return Filing</a>
+                                    <a href="services/advance-tax-compliance.html" class="compact-sub-link">Advance Tax
+                                        Compliance</a>
+                                </div>
+                                <div id="audit-fin" class="compact-sub-group">
+                                    <a href="services/statutory-audit-coordination.html"
+                                        class="compact-sub-link">Statutory Audit</a>
+                                    <a href="services/internal-audit.html" class="compact-sub-link">Internal Audit</a>
+                                    <a href="services/tax-audit.html" class="compact-sub-link">Tax Audit</a>
+                                    <a href="services/management-audit.html" class="compact-sub-link">Management
+                                        Audit</a>
+                                </div>
+                                <div id="ipr-rights" class="compact-sub-group">
+                                    <a href="services/trademark-registration.html" class="compact-sub-link">Trademark
+                                        Registration</a>
+                                    <a href="services/tm-objection-reply.html" class="compact-sub-link">Trademark
+                                        Objection Reply</a>
+                                    <a href="services/tm-hearing-support.html" class="compact-sub-link">Trademark
+                                        Opposition</a>
+                                    <a href="services/patent-registration.html" class="compact-sub-link">Patent
+                                        Registration</a>
+                                    <a href="services/copyright-registration.html" class="compact-sub-link">Copyright
+                                        Registration</a>
+                                </div>
+                                <div id="cert-license" class="compact-sub-group">
+                                    <a href="services/iso-certification.html" class="compact-sub-link">ISO
+                                        Certification</a>
+                                    <a href="services/bis-certification.html" class="compact-sub-link">BIS
+                                        Registration</a>
+                                    <a href="services/fssai-registration.html" class="compact-sub-link">FSSAI
+                                        Renewal</a>
+                                    <a href="services/iec-import-export-code.html" class="compact-sub-link">Import
+                                        Export License Modification</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Mega Menu: Protect Your Business -->
+                <li class="nav-item-compact-dropdown">
+                    <a href="javascript:void(0)" class="nav-link compact-toggle">
+                        Grow Your Business <span class="dropdown-arrow">&#9660;</span>
+                    </a>
+                    <div class="mega-menu-compact">
+                        <div class="compact-container">
+                            <ul class="compact-left">
+                                <li class="compact-cat-item active" data-target="sebi-comp">
+                                    <span class="compact-cat-link">Securities & SEBI Compliance <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="fema-nri">
+                                    <span class="compact-cat-link">FEMA & NRI Compliance <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="val-diligence">
+                                    <span class="compact-cat-link">Business Valuation & Due Diligence <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="legal-agree">
+                                    <span class="compact-cat-link">Legal Agreements <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="intl-expand">
+                                    <span class="compact-cat-link">International Expansion <span
+                                            class="arrow">&#8250;</span></span>
+                                </li>
+                            </ul>
+                            <div class="compact-right">
+                                <div id="sebi-comp" class="compact-sub-group active">
+                                    <a href="services/ipo-compliance.html" class="compact-sub-link">IPO Compliance</a>
+                                    <a href="services/sebi-lodr-compliance.html" class="compact-sub-link">SEBI Listing
+                                        Compliance</a>
+                                    <a href="services/merchant-banking-support.html" class="compact-sub-link">Merchant
+                                        Banking Support</a>
+                                    <a href="services/pit-insider-trading-compliance.html"
+                                        class="compact-sub-link">Insider Trading Compliance</a>
+                                    <a href="services/takeover-code-compliance.html" class="compact-sub-link">Takeover
+                                        Code Compliance</a>
+                                </div>
+                                <div id="fema-nri" class="compact-sub-group">
+                                    <a href="services/fema-compliance.html" class="compact-sub-link">FEMA Advisory</a>
+                                    <a href="services/fc-gpr-fc-trs.html" class="compact-sub-link">ODI/FDI Reporting</a>
+                                    <a href="services/nri-investment-advisory.html" class="compact-sub-link">NRI/Foreign
+                                        Investment Advisory</a>
+                                    <a href="services/fema-compliance.html" class="compact-sub-link">RBI Compliances</a>
+                                </div>
+                                <div id="val-diligence" class="compact-sub-group">
+                                    <a href="services/valuation-report.html" class="compact-sub-link">Business
+                                        Valuation</a>
+                                    <a href="services/due-diligence-audit.html" class="compact-sub-link">Financial Due
+                                        Diligence</a>
+                                    <a href="services/secretarial-audit.html" class="compact-sub-link">Secretarial Due
+                                        Diligence</a>
+                                    <a href="services/compliance-audit.html" class="compact-sub-link">Compliance Health
+                                        Check</a>
+                                </div>
+                                <div id="legal-agree" class="compact-sub-group">
+                                    <a href="services/shareholders-agreement-drafting.html"
+                                        class="compact-sub-link">Shareholders Agreement</a>
+                                    <a href="services/partnership-firm-registration.html"
+                                        class="compact-sub-link">Partnership Deed</a>
+                                    <a href="services/vendor-agreements.html" class="compact-sub-link">Vendor
+                                        Agreements</a>
+                                    <a href="services/employment-contracts.html" class="compact-sub-link">Employment
+                                        Contracts</a>
+                                    <a href="services/ndas-mous.html" class="compact-sub-link">NDAs & MoUs</a>
+                                </div>
+                                <div id="intl-expand" class="compact-sub-group">
+                                    <a href="services/foreign-subsidiary-setup.html" class="compact-sub-link">Foreign
+                                        Subsidiary Setup</a>
+                                    <a href="services/branch-office-setup.html" class="compact-sub-link">Branch Office
+                                        Setup</a>
+                                    <a href="services/liaison-office-setup.html" class="compact-sub-link">Liaison Office
+                                        Setup</a>
+                                    <a href="services/bo-lo-closure.html" class="compact-sub-link">BO/LO Closure</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li><a href="cs-yash-shah-speaks.html" class="nav-link">CS Yash Shah Speaks</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== PAGE HEADER ===== -->
+    <section class="hero" style="padding: var(--spacing-2xl) 0;">
+        <div class="container">
+            <div class="text-center">
+                <h1>Knowledge Bank</h1>
+                <p class="subtitle">Compliance guides, FAQs, and resources for Indian businesses</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SEARCH ===== -->
+    <section class="section section-white" style="padding-top: 0;">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="searchKnowledge" class="form-input"
+                    placeholder="Search articles, guides, FAQs..." style="width: 100%;">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COMPLIANCE CHECKLISTS ===== -->
+    <section class="section section-white" style="padding-top: 0;">
+        <div class="container">
+            <h2 class="mb-lg">Compliance Checklists</h2>
+
+            <div class="grid grid-3">
+                <div class="article-card">
+                    <span class="article-tag">Checklist</span>
+                    <h3>Annual ROC Compliance Checklist</h3>
+                    <p>Complete checklist for annual ROC filings including AOC-4, MGT-7, and other mandatory returns.
+                    </p>
+                    <a href="#" class="btn btn-outline btn-sm mt-md">Download PDF</a>
+                </div>
+
+                <div class="article-card">
+                    <span class="article-tag">Checklist</span>
+                    <h3>GST Compliance Calendar 2026</h3>
+                    <p>Month-wise GST return filing schedule with due dates and applicable forms.</p>
+                    <a href="#" class="btn btn-outline btn-sm mt-md">Download PDF</a>
+                </div>
+
+                <div class="article-card">
+                    <span class="article-tag">Checklist</span>
+                    <h3>Startup Registration Checklist</h3>
+                    <p>Step-by-step checklist for incorporating a Private Limited Company or LLP in India.</p>
+                    <a href="#" class="btn btn-outline btn-sm mt-md">Download PDF</a>
+                </div>
+
+                <div class="article-card">
+                    <span class="article-tag">Checklist</span>
+                    <h3>Board Meeting Requirements</h3>
+                    <p>Checklist for conducting board meetings, preparing agenda, and maintaining minutes.</p>
+                    <a href="#" class="btn btn-outline btn-sm mt-md">Download PDF</a>
+                </div>
+
+                <div class="article-card">
+                    <span class="article-tag">Checklist</span>
+                    <h3>Tax Audit Documentation</h3>
+                    <p>Documents required for tax audit under Section 44AB of Income Tax Act.</p>
+                    <a href="#" class="btn btn-outline btn-sm mt-md">Download PDF</a>
+                </div>
+
+                <div class="article-card">
+                    <span class="article-tag">Checklist</span>
+                    <h3>FEMA Compliance Guide</h3>
+                    <p>Foreign Exchange Management Act compliance requirements for companies with FDI.</p>
+                    <a href="#" class="btn btn-outline btn-sm mt-md">Download PDF</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ARTICLES & GUIDES ===== -->
+    <section class="section section-blue">
+        <div class="container">
+            <h2 class="mb-lg">Articles & Guides</h2>
+
+            <div class="grid grid-2">
+                <div class="article-card">
+                    <span class="article-tag">Guide</span>
+                    <h3>Complete Guide to Private Limited Company Registration</h3>
+                    <p>Everything you need to know about incorporating a Private Limited Company in India, including
+                        process, documents, and timeline.</p>
+                    <p class="mt-sm" style="font-size: 0.9rem; color: var(--color-text-secondary);">📅 Updated: January
+                        2026 | ⏱️ 10 min read</p>
+                    <a href="#" class="btn btn-primary btn-sm mt-md">Read Article</a>
+                </div>
+
+                <div class="article-card">
+                    <span class="article-tag">Guide</span>
+                    <h3>Understanding ROC Annual Filing Requirements</h3>
+                    <p>Detailed guide on ROC annual filings, including AOC-4, MGT-7, penalties for non-compliance, and
+                        filing process.</p>
+                    <p class="mt-sm" style="font-size: 0.9rem; color: var(--color-text-secondary);">📅 Updated: December
+                        2025 | ⏱️ 8 min read</p>
+                    <a href="#" class="btn btn-primary btn-sm mt-md">Read Article</a>
+                </div>
+
+                <div class="article-card">
+                    <span class="article-tag">Article</span>
+                    <h3>GST Registration: Who Needs It and How to Apply</h3>
+                    <p>Comprehensive article on GST registration thresholds, exemptions, required documents, and online
+                        application process.</p>
+                    <p class="mt-sm" style="font-size: 0.9rem; color: var(--color-text-secondary);">📅 Updated: December
+                        2025 | ⏱️ 7 min read</p>
+                    <a href="#" class="btn btn-primary btn-sm mt-md">Read Article</a>
+                </div>
+
+                <div class="article-card">
+                    <span class="article-tag">Guide</span>
+                    <h3>Startup India Registration: Benefits and Process</h3>
+                    <p>How to register under Startup India scheme, eligibility criteria, benefits, and tax exemptions
+                        available.</p>
+                    <p class="mt-sm" style="font-size: 0.9rem; color: var(--color-text-secondary);">📅 Updated: January
+                        2026 | ⏱️ 9 min read</p>
+                    <a href="#" class="btn btn-primary btn-sm mt-md">Read Article</a>
+                </div>
+
+                <div class="article-card">
+                    <span class="article-tag">Article</span>
+                    <h3>Director KYC (DIR-3 KYC): Complete Guide</h3>
+                    <p>Everything about annual DIR-3 KYC filing for directors, due dates, consequences of
+                        non-compliance, and filing procedure.</p>
+                    <p class="mt-sm" style="font-size: 0.9rem; color: var(--color-text-secondary);">📅 Updated: December
+                        2025 | ⏱️ 6 min read</p>
+                    <a href="#" class="btn btn-primary btn-sm mt-md">Read Article</a>
+                </div>
+
+                <div class="article-card">
+                    <span class="article-tag">Guide</span>
+                    <h3>SEBI LODR Compliance for Listed Companies</h3>
+                    <p>An overview of Listing Obligations and Disclosure Requirements for companies listed on stock
+                        exchanges.</p>
+                    <p class="mt-sm" style="font-size: 0.9rem; color: var(--color-text-secondary);">📅 Updated: January
+                        2026 | ⏱️ 12 min read</p>
+                    <a href="#" class="btn btn-primary btn-sm mt-md">Read Article</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQs ===== -->
+    <section class="section section-white">
+        <div class="container container-narrow">
+            <h2 class="text-center mb-xl">Frequently Asked Questions</h2>
+
+            <div class="service-card mb-md">
+                <h4>What is the difference between Private Limited Company and LLP?</h4>
+                <p>A Private Limited Company is a separate legal entity with limited liability, suitable for businesses
+                    seeking funding and scalability. An LLP (Limited Liability Partnership) combines partnership
+                    flexibility with limited liability, ideal for professional services and small businesses. The main
+                    differences are in ownership structure, compliance requirements, and tax treatment.</p>
+            </div>
+
+            <div class="service-card mb-md">
+                <h4>What are the annual compliance requirements for a Private Limited Company?</h4>
+                <p>Key annual compliances include: (1) ROC annual filing (AOC-4 and MGT-7), (2) Income Tax Return, (3)
+                    GST Returns (if applicable), (4) Board Meetings (minimum 4 per year), (5) Annual General Meeting,
+                    and (6) Statutory Audit. Non-compliance can result in penalties.</p>
+            </div>
+
+            <div class="service-card mb-md">
+                <h4>How long does it take to incorporate a company in India?</h4>
+                <p>With proper documentation, a Private Limited Company can be incorporated in 7-10 working days through
+                    the SPICe+ form. The timeline depends on name availability, document verification by MCA, and
+                    digital signature certificate (DSC) issuance.</p>
+            </div>
+
+            <div class="service-card mb-md">
+                <h4>Is GST registration mandatory for all businesses?</h4>
+                <p>GST registration is mandatory if annual turnover exceeds ₹40 lakhs (₹20 lakhs for service providers
+                    in special category states). It's also mandatory for inter-state supply, e-commerce operators, and
+                    certain specified categories regardless of turnover.</p>
+            </div>
+
+            <div class="service-card mb-md">
+                <h4>What is Startup India certification and how to get it?</h4>
+                <p>Startup India is a DPIIT recognition that provides tax benefits, easier compliance, and access to
+                    funding schemes. To qualify, the entity must be incorporated as a Private Limited Company, LLP, or
+                    Partnership Firm, be less than 10 years old, have turnover below ₹100 crores, and work towards
+                    innovation or development.</p>
+            </div>
+
+            <div class="service-card mb-md">
+                <h4>What happens if I miss the ROC filing deadline?</h4>
+                <p>Late filing of ROC returns attracts penalties starting from ₹100 per day per document. Continued
+                    non-compliance can lead to director disqualification, striking off the company name, and prosecution
+                    under the Companies Act, 2013.</p>
+            </div>
+
+            <div class="service-card mb-md">
+                <h4>Do I need a Company Secretary for my private company?</h4>
+                <p>Appointment of a full-time Company Secretary is mandatory only for companies with paid-up share
+                    capital of ₹10 crores or more. However, many companies engage CS professionals on a retainer basis
+                    for compliance management and advisory.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA SECTION ===== -->
+    <section class="section section-white" style="background: var(--gradient-blue); color: var(--color-white);">
+        <div class="container text-center">
+            <h2 style="color: var(--color-white);">Still Have Questions?</h2>
+            <p class="subtitle" style="color: rgba(255, 255, 255, 0.9);">Our compliance experts are here to help</p>
+            <div class="flex-center gap-md" style="margin-top: var(--spacing-xl);">
+                <a href="query.html" class="btn btn-primary btn-lg">Submit a Query</a>
+                <a href="contact.html" class="btn btn-secondary btn-lg">Talk to Expert</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+            <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About CS Firm</h4>
+                    <p>We are a professional Company Secretaries and CA firm providing comprehensive corporate, tax, and
+                        compliance advisory services across India.</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/in/yash-k-shah-66b1b6273" target="_blank" class="social-icon"
+                            aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/pcs_yash_shah" target="_blank" class="social-icon" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4A3.6,3.6 0 0,0 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6A3.6,3.6 0 0,0 16.4,4H7.6M17.25,5.5A1.25,1.25 0 0,1 18.5,6.75A1.25,1.25 0 0,1 17.25,8A1.25,1.25 0 0,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services/private-limited-company-registration.html">Company Registration</a></li>
+                        <li><a href="services/annual-roc-filing.html">ROC Compliance</a></li>
+                        <li><a href="services/gst-registration.html">Tax Advisory</a></li>
+                        <li><a href="services/ipo-compliance.html">IPO & Listed Entity</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><strong>Email:</strong> csyashkshah@gmail.com</p>
+                    <p><strong>Phone:</strong> +91 91575 28232</p>
+                    <p><strong>Location:</strong> India (PAN-India Services)</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 CS Firm. All rights reserved. | ICSI-Aligned Company Secretaries & Chartered Accountants</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
+
+
+
+
+

@@ -1,0 +1,268 @@
+/* ===== MEGA MENU STYLES (REVISED) ===== */
+.nav-item-services {
+    position: static !important;
+    /* Allow full-width menu relative to header/nav */
+}
+
+/* Mega Menu Container */
+.mega-menu {
+    position: absolute;
+    top: 80px;
+    /* Header height */
+    left: 0;
+    width: 100%;
+    background: var(--color-white);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    z-index: var(--z-dropdown);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    border-top: 1px solid var(--color-border);
+}
+
+/* Show Menu on Hover (Desktop) */
+@media (min-width: 969px) {
+    .nav-item-services:hover .mega-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+}
+
+.mega-menu-wrapper {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    height: 550px;
+    /* Fixed height for consistent design */
+    position: relative;
+    /* Context for absolute positioning of content */
+}
+
+/* Left Panel - Categories List */
+.mega-sidebar {
+    width: 25%;
+    background: #F8F9FA;
+    border-right: 1px solid var(--color-border);
+    overflow-y: auto;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    height: 100%;
+}
+
+.mega-category-item {
+    position: static;
+    /* Important: Allows child content to position relative to wrapper */
+}
+
+.mega-category-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 24px;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--color-dark-grey);
+    transition: all 0.2s ease;
+    border-left: 4px solid transparent;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.mega-category-link:hover,
+.mega-category-item.active .mega-category-link {
+    background: var(--color-white);
+    color: var(--color-primary-blue);
+    border-left-color: var(--color-primary-blue);
+}
+
+.mega-category-link .arrow {
+    font-size: 0.8rem;
+    opacity: 0;
+    transform: translateX(-5px);
+    transition: all 0.2s ease;
+}
+
+.mega-category-link:hover .arrow,
+.mega-category-item.active .mega-category-link .arrow {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Right Panel - Content (Nested inside li but positioned absolutely) */
+.mega-content-panel {
+    position: absolute;
+    left: 25%;
+    top: 0;
+    width: 75%;
+    height: 100%;
+    padding: var(--spacing-lg) var(--spacing-xl);
+    overflow-y: auto;
+    background: var(--color-white);
+    display: none;
+    /* Hidden by default */
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.mega-category-item.active .mega-content-panel {
+    display: block;
+    opacity: 1;
+}
+
+/* Content Grid */
+.subservices-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+}
+
+.subservice-card {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: var(--radius-sm);
+    transition: var(--transition-fast);
+}
+
+.subservice-card:hover {
+    background: var(--color-light-blue);
+}
+
+.subservice-link {
+    color: var(--color-dark-grey);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    line-height: 1.4;
+    display: block;
+}
+
+.subservice-card:hover .subservice-link {
+    color: var(--color-primary-blue);
+}
+
+/* Category Title in Mobile (Hidden on Desktop) */
+.mobile-cat-title {
+    display: none;
+}
+
+/* Scrollbar Styling */
+.mega-sidebar::-webkit-scrollbar,
+.mega-content-panel::-webkit-scrollbar {
+    width: 6px;
+}
+
+.mega-sidebar::-webkit-scrollbar-track,
+.mega-content-panel::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.mega-sidebar::-webkit-scrollbar-thumb,
+.mega-content-panel::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 3px;
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+@media (max-width: 968px) {
+    .nav-item-services {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mega-menu {
+        position: static;
+        width: 100%;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border-top: none;
+        display: none;
+        /* JS toggles this or CSS based on parent active class */
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+        padding: 0;
+    }
+
+    .nav-item-services.active .mega-menu {
+        display: block;
+        max-height: 2000px;
+        /* Arbitrary large height */
+    }
+
+    .mega-menu-wrapper {
+        display: block;
+        /* Stack vertically */
+        height: auto;
+        padding-left: var(--spacing-sm);
+    }
+
+    .mega-sidebar {
+        width: 100%;
+        height: auto;
+        background: transparent;
+        border: none;
+    }
+
+    .mega-category-item {
+        position: relative;
+        /* Reset to normal stacking */
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .mega-category-link {
+        padding: 12px 0;
+        border-left: none;
+        background: transparent !important;
+        font-size: 1rem;
+    }
+
+    .mega-category-item.active .mega-category-link {
+        color: var(--color-primary-blue);
+    }
+
+    .mega-category-link .arrow {
+        transform: rotate(90deg);
+        opacity: 1;
+        /* Always show arrow on mobile to indicate expandability */
+    }
+
+    .mega-category-item.active .mega-category-link .arrow {
+        transform: rotate(-90deg);
+    }
+
+    /* Content Panel on Mobile -> Accordion */
+    .mega-content-panel {
+        position: static;
+        /* Stack under the link */
+        width: 100%;
+        height: auto;
+        padding: 0 0 var(--spacing-md) var(--spacing-md);
+        background: transparent;
+        display: none;
+        opacity: 1;
+    }
+
+    .mega-category-item.active .mega-content-panel {
+        display: block;
+    }
+
+    .subservices-grid {
+        grid-template-columns: 1fr;
+        /* Single column */
+        gap: 2px;
+    }
+
+    .subservice-card {
+        padding: 6px 0;
+    }
+
+    .subservice-card:hover {
+        background: transparent;
+    }
+}

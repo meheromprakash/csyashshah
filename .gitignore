@@ -1,0 +1,22 @@
+# Editor / IDE
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python / scripts
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Environment & local secrets
+.env
+.env.local
+
+# Netlify local state
+.netlify/
