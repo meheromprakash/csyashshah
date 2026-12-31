@@ -69,6 +69,79 @@
             font-size: 1.1rem;
             line-height: var(--line-height-relaxed);
         }
+
+        .assignments-section {
+            padding: var(--spacing-3xl) 0;
+            background: var(--color-light-blue);
+        }
+
+        .assignments-header {
+            text-align: center;
+            max-width: 780px;
+            margin: 0 auto var(--spacing-2xl);
+        }
+
+        .assignments-header h2 {
+            color: var(--color-dark-grey);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .assignments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-xl);
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .assignment-card {
+            background: var(--color-white);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-xl);
+            box-shadow: var(--shadow-md);
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+        }
+
+        .assignment-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--color-primary-blue);
+            color: var(--color-white);
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .assignment-card h3 {
+            color: var(--color-primary-blue);
+            font-size: 1.25rem;
+            margin: 0;
+        }
+
+        .assignment-card p {
+            color: var(--color-text-secondary);
+            line-height: var(--line-height-relaxed);
+            margin: 0;
+        }
+
+        .assignments-summary {
+            max-width: 860px;
+            margin: 0 auto;
+            background: var(--color-white);
+            border-left: 4px solid var(--color-primary-blue);
+            border-radius: var(--radius-md);
+            padding: var(--spacing-lg) var(--spacing-xl);
+            box-shadow: var(--shadow-sm);
+            color: var(--color-dark-grey);
+            font-weight: 500;
+            line-height: var(--line-height-relaxed);
+            text-align: center;
+        }
     </style>
 </head>
 
@@ -380,6 +453,67 @@
                     </div>
                 </li>
 
+                <!-- Mega Menu: Insurance Advisory & Services -->
+                <li class="nav-item-compact-dropdown">
+                    <a href="javascript:void(0)" class="nav-link compact-toggle">
+                        Insurance Advisory &amp; Services <span class="dropdown-arrow">&#9660;</span>
+                    </a>
+                    <div class="mega-menu-compact">
+                        <div class="compact-container">
+                            <ul class="compact-left">
+                                <li class="compact-cat-item active" data-target="ins-life">
+                                    <span class="compact-cat-link">Life Insurance <span class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="ins-general">
+                                    <span class="compact-cat-link">General Insurance <span class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="ins-corporate">
+                                    <span class="compact-cat-link">Corporate &amp; Commercial Insurance <span class="arrow">&#8250;</span></span>
+                                </li>
+                                <li class="compact-cat-item" data-target="ins-claims">
+                                    <span class="compact-cat-link">Policy &amp; Claims Assistance <span class="arrow">&#8250;</span></span>
+                                </li>
+                            </ul>
+                            <div class="compact-right">
+                                <div id="ins-life" class="compact-sub-group active">
+                                    <a href="services/term-insurance.html" class="compact-sub-link">Term Insurance</a>
+                                    <a href="services/traditional-life-insurance-plans.html" class="compact-sub-link">Traditional Life Insurance Plans</a>
+                                    <a href="services/child-education-plans.html" class="compact-sub-link">Child Education Plans</a>
+                                    <a href="services/retirement-and-pension-plans.html" class="compact-sub-link">Retirement and Pension Plans</a>
+                                    <a href="services/savings-and-protection-plans.html" class="compact-sub-link">Savings and Protection Plans</a>
+                                </div>
+                                <div id="ins-general" class="compact-sub-group">
+                                    <a href="services/health-insurance.html" class="compact-sub-link">Health Insurance</a>
+                                    <a href="services/motor-insurance.html" class="compact-sub-link">Motor Insurance</a>
+                                    <a href="services/travel-insurance.html" class="compact-sub-link">Travel Insurance</a>
+                                    <a href="services/home-insurance.html" class="compact-sub-link">Home Insurance</a>
+                                    <a href="services/fire-and-property-insurance.html" class="compact-sub-link">Fire and Property Insurance</a>
+                                    <a href="services/marine-insurance.html" class="compact-sub-link">Marine Insurance</a>
+                                    <a href="services/commercial-vehicle-insurance.html" class="compact-sub-link">Commercial Vehicle Insurance</a>
+                                    <a href="services/personal-accident-insurance.html" class="compact-sub-link">Personal Accident Insurance</a>
+                                </div>
+                                <div id="ins-corporate" class="compact-sub-group">
+                                    <a href="services/directors-and-officers-liability-insurance.html" class="compact-sub-link">Directors and Officers Liability Insurance</a>
+                                    <a href="services/professional-indemnity-insurance.html" class="compact-sub-link">Professional Indemnity Insurance</a>
+                                    <a href="services/group-health-insurance.html" class="compact-sub-link">Group Health Insurance</a>
+                                    <a href="services/group-personal-accident-insurance.html" class="compact-sub-link">Group Personal Accident Insurance</a>
+                                    <a href="services/industrial-and-business-insurance.html" class="compact-sub-link">Industrial and Business Insurance</a>
+                                    <a href="services/marine-cargo-insurance.html" class="compact-sub-link">Marine Cargo Insurance</a>
+                                    <a href="services/liability-insurance.html" class="compact-sub-link">Liability Insurance</a>
+                                    <a href="services/employee-compensation-insurance.html" class="compact-sub-link">Employee Compensation Insurance</a>
+                                </div>
+                                <div id="ins-claims" class="compact-sub-group">
+                                    <a href="services/insurance-requirement-assessment.html" class="compact-sub-link">Insurance Requirement Assessment</a>
+                                    <a href="services/policy-documentation-assistance.html" class="compact-sub-link">Policy Documentation Assistance</a>
+                                    <a href="services/policy-renewal-support.html" class="compact-sub-link">Policy Renewal Support</a>
+                                    <a href="services/claim-documentation-and-follow-up.html" class="compact-sub-link">Claim Documentation and Follow-up</a>
+                                    <a href="services/existing-policy-review.html" class="compact-sub-link">Existing Policy Review</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
                 <li><a href="cs-yash-shah-speaks.html" class="nav-link">CS Yash Shah Speaks</a></li>
                 <li><a href="contact.html" class="nav-link">Contact Us</a></li>
             </ul>
@@ -410,6 +544,40 @@
                 <p class="video-desc">
                     Gain professional insights from Practicing Company Secretary Yash Shah as he covers critical compliance topics, corporate governance requirements, and regulatory updates essential for startups and established businesses in India.
                 </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SPECIALISED ASSIGNMENTS SECTION ===== -->
+    <section class="assignments-section">
+        <div class="container">
+            <div class="assignments-header">
+                <h2>Landmark Assignments &amp; Advisory Highlights</h2>
+                <p class="subtitle">Select specialised corporate restructuring and capital market transactions executed by Yash Shah &amp; Associates.</p>
+            </div>
+
+            <div class="assignments-grid">
+                <article class="assignment-card">
+                    <span class="assignment-badge">1</span>
+                    <h3>Conversion of Private Limited Company into Section 8 Company</h3>
+                    <p>Yash Shah &amp; Associates has successfully executed one of India's rarest and most specialised corporate restructuring transactions involving the conversion of an existing Private Limited Company into a Section 8 Company under the Companies Act, 2013. The assignment involved detailed legal structuring, alteration of constitutional documents and completion of applicable statutory and regulatory formalities.</p>
+                </article>
+
+                <article class="assignment-card">
+                    <span class="assignment-badge">2</span>
+                    <h3>Preferential Issue of a Listed NBFC</h3>
+                    <p>Yash Shah &amp; Associates has successfully handled a preferential issue transaction of a listed Non-Banking Financial Company (NBFC), involving corporate approvals, transaction documentation, regulatory compliances and coordination with relevant stakeholders under applicable SEBI regulations and stock exchange requirements.</p>
+                </article>
+
+                <article class="assignment-card">
+                    <span class="assignment-badge">3</span>
+                    <h3>Open Offer under SEBI SAST Regulations</h3>
+                    <p>Yash Shah &amp; Associates has successfully handled an Open Offer assignment under the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, involving transaction documentation, regulatory compliances and coordination throughout the applicable open offer process.</p>
+                </article>
+            </div>
+
+            <div class="assignments-summary">
+                These assignments reflect our firm's practical expertise in corporate restructuring, capital market transactions, securities law and complex regulatory compliances.
             </div>
         </div>
     </section>

@@ -232,7 +232,11 @@ a:hover {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--spacing-xl);
+    gap: var(--spacing-md);
+}
+
+.nav.container {
+    max-width: 1380px;
 }
 
 .logo {
@@ -240,12 +244,12 @@ a:hover {
     align-items: center;
     height: 100%;
     flex-shrink: 0;
-    margin-right: var(--spacing-lg);
+    margin-right: var(--spacing-xs);
 }
 
 .logo img {
-    max-height: 48px;
-    height: 48px;
+    max-height: 44px;
+    height: 44px;
     width: auto;
     object-fit: contain;
     display: block;
@@ -258,7 +262,7 @@ a:hover {
 .nav-menu {
     display: flex;
     list-style: none;
-    gap: var(--spacing-lg);
+    gap: 0.35rem;
     align-items: center;
     flex-wrap: nowrap;
 }
@@ -267,9 +271,8 @@ a:hover {
     display: inline-block;
     color: var(--color-dark-grey);
     font-weight: 500;
-    font-size: 0.9375rem;
-    /* 15px - increased by 2px from 13px */
-    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: 0.85rem;
+    padding: 0.35rem 0.55rem;
     border-radius: var(--radius-sm);
     transition: var(--transition-fast);
     position: relative;
@@ -809,7 +812,7 @@ input[type="file"]::file-selector-button:hover {
 }
 
 /* ===== RESPONSIVE DESIGN (MOBILE-FIRST) ===== */
-@media (max-width: 968px) {
+@media (max-width: 1180px) {
     .nav-menu {
         position: fixed;
         top: 80px;
@@ -823,6 +826,7 @@ input[type="file"]::file-selector-button:hover {
         transition: var(--transition-base);
         align-items: flex-start;
         gap: var(--spacing-md);
+        overflow-y: auto;
     }
 
     .nav-menu.active {
@@ -844,7 +848,9 @@ input[type="file"]::file-selector-button:hover {
     .mobile-toggle.active span:nth-child(3) {
         transform: rotate(-45deg) translate(7px, -7px);
     }
+}
 
+@media (max-width: 968px) {
     .logo img {
         max-height: 42px;
     }
